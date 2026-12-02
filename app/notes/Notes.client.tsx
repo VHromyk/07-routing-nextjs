@@ -14,14 +14,18 @@ import Modal from "@/components/Modal/Modal";
 import NoteForm from "@/components/NoteForm/NoteForm";
 import useCreateNote from "@/hooks/useCreateNote";
 
-export default function NotesClient() {
+type NotesClientProps = {
+  tag?: string;
+};
+
+export default function NotesClient({ tag }: NotesClientProps) {
   const [query, setQuery] = useState("");
   const [page, setPage] = useState(1);
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const { data, isLoading, isError } = useQuery({
-    queryKey: ["notes", page, query],
-    queryFn: () => fetchNotes({ page, query }),
+    queryKey: ["notes", page, query, tag],
+    queryFn: () => fetchNotes({ page, query, tag }),
     placeholderData: keepPreviousData,
   });
 

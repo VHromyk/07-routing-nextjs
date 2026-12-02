@@ -6,7 +6,13 @@ import * as Yup from "yup";
 import css from "./NoteForm.module.css";
 import type { NoteData } from "@/types/note";
 
-const NOTE_TAGS = ["Todo", "Work", "Personal", "Meeting", "Shopping"] as const;
+export const NOTE_TAGS = [
+  "Todo",
+  "Work",
+  "Personal",
+  "Meeting",
+  "Shopping",
+] as const;
 
 const NoteFormSchema = Yup.object().shape({
   title: Yup.string()
