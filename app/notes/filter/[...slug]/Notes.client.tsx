@@ -4,7 +4,7 @@ import { useState } from "react";
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { useDebouncedCallback } from "use-debounce";
 import { Toaster } from "react-hot-toast";
-import css from "./NotesPage.module.css";
+import css from "../../NotesPage.module.css";
 import { fetchNotes } from "@/lib/api";
 import type { NoteData } from "@/types/note";
 import SearchBox from "@/components/SearchBox/SearchBox";

@@ -1,5 +1,5 @@
 import React from "react";
-import NotesClient from "@/app/notes/Notes.client";
+import NotesClient from "./Notes.client";
 
 interface FilteredPageProps {
   params: Promise<{ slug: string[] }>;
